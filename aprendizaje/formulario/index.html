@@ -1,0 +1,51 @@
+<html lang="es">
+    <head>
+        <title> Inscripcion a equipo </title>
+        <style>
+            :root{
+                --back-bg: #000;
+                --white-cl: #fff;
+            }
+            *{
+                padding: 0%;
+                margin: 0%;
+            }
+            main{background-color: var(back-bg);}
+            form{display: flex;
+                gap: 16px;
+                flex-direction: column;}
+            div{background-color: bisque;}
+        </style>
+    </head>
+    <body>
+        <main>
+            <h1>
+                Formulario a equipo 02-2026
+            </h1>
+            <form autocomplete="off">
+              <div>
+                <label for="carne">Carne de estudiante</label>
+                 <input type="text" id="carne" placeholder="Escribe tu carne" required/>
+              </div>
+              <div>
+                <label for="nombrestudiante">Nombre del estudiante</label>
+                 <input type="text" id="nombrestudiante" placeholder="Escribe tu nombre" required />
+              </div>
+              <div>
+                <label for="Añonacimiento">Ano de nacimiento</label>
+                 <input type="date" id="Añonacimiento" required max="2010-07-23"/>
+              </div>
+              <div>  
+                 <label for="selectequipo">Selecciona tu equipo</label>
+                 <select id="selectequipo">
+                    <option value="1">FC Barcelona</option>
+                    <option value="2">Real Madrid</option>
+                 </select>
+            </div>
+            <div>
+                <input type="submit" value="Enviar"/>
+            </div>
+            </form>
+        </main>
+    </body>
+</html>
